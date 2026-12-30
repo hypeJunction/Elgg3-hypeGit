@@ -14,9 +14,10 @@
 		}
 	],
 	"extra": {
-		"installer-name": "hypeGit"
+		"installer-name": "hypegit"
 	},
 	"require": {
+		"elgg/elgg": "^4.0",
 		"php": ">=7.0",
 		"composer/installers": "~1.0",
 		"knplabs/github-api": "^2.8",
