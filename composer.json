@@ -16,7 +16,7 @@
 		}
 	],
 	"extra": {
-		"installer-name": "hypeGit"
+		"installer-name": "hypegit"
 	},
 	"require": {
 		"composer/installers": "~1.0",
