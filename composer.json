@@ -26,7 +26,7 @@
   "require": {
     "php": ">=8.3",
     "ext-intl": "*",
-    "elgg/elgg": "~7.0.0",
+    "elgg/elgg": "^7.0",
     "composer/installers": "^2.0",
     "knplabs/github-api": "^3.0",
     "php-http/guzzle7-adapter": "^1.0"
@@ -35,6 +35,5 @@
     "psr-4": {
       "hypeJunction\\\\Git\\\\": "classes/hypeJunction/Git/"
     }
-  },
-  "version": "1.2.3"
+  }
 }
