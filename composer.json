@@ -16,7 +16,7 @@
 		}
 	],
 	"extra": {
-		"installer-name": "hypeGit"
+		"installer-name": "hypegit"
 	},
 	"config": {
 		"allow-plugins": {
